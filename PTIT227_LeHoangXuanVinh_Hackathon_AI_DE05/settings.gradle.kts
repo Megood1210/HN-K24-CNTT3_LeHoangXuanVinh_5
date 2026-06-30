@@ -1,0 +1,1 @@
+rootProject.name = "PTIT227_LeHoangXuanVinh_Hackathon_AI_DE05"
